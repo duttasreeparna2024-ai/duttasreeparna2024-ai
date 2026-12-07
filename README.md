@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Sreeparna Dutta — AI and Machine Learning" width="100%"/>
+<img src="./assets/hero.svg" alt="Sreeparna Dutta" width="100%" />
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=B.Tech+CSE+%7C+AI+%26+ML;Python+%26+C+%7C+Data+Structures+%26+Algorithms;NumPy+%26+Pandas+%7C+Data+Analytics;Learning+Today.+Building+Tomorrow." alt="Typing introduction"/>
 
