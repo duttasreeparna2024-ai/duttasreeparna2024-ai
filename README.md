@@ -1,104 +1,113 @@
- <div align="center">
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:050510,35:240046,70:3C096C,100:00B4D8&text=SREEPARNA%20DUTTA&fontSize=58&fontColor=ffffff&fontAlignY=42&animation=twinkling&stroke=00E5FF&strokeWidth=1&desc=AI%20%26%20ML%20ENGINEER%20IN%20THE%20MAKING&descSize=17&descAlignY=62&descColor=E0AAFF" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&amp;height=300&amp;color=0:050510,35:240046,70:3C096C,100:00B4D8&amp;text=SREEPARNA%20DUTTA&amp;fontSize=58&amp;fontColor=ffffff&amp;fontAlignY=42&amp;animation=twinkling&amp;stroke=00E5FF&amp;strokeWidth=1&amp;desc=AI%20%26%20ML%20ENGINEER%20IN%20THE%20MAKING&amp;descSize=17&amp;descAlignY=62&amp;descColor=E0AAFF" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2200&pause=700&color=00E5FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+Digital+Universe+%F0%9F%91%BE;B.Tech+CSE+%7C+Artificial+Intelligence+%26+ML;Python+%7C+C+%7C+Data+Structures+%26+Algorithms;NumPy+%7C+Pandas+%7C+Data+Analytics;Exploring+the+Future+of+Intelligent+Systems" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;duration=2200&amp;pause=700&amp;color=00E5FF&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Welcome+to+my+Digital+Universe;B.Tech+CSE+AI+and+ML;Python+and+C+DSA;Data+Analytics+and+Machine+Learning;Exploring+the+Future+of+Intelligent+Systems" />
 
 <br/>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Profile-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-00D9FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Status-Always%20Learning-7B2CBF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20%26%20ML-Enthusiast-7209B7?style=for-the-badge&amp;logo=brain&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/Data-Analytics-00B4D8?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" />
 
 <br/><br/>
 
-*"Code with logic. Think with curiosity. Build with intelligence."*
+"Code with logic. Think with curiosity. Build with intelligence."
 
 </div>
 
----
+◈ 01. THE DEVELOPER BEHIND THE CODE
 
-## ◈ THE DEVELOPER BEHIND THE CODE
+<img align="right" width="170" src="https://skillicons.dev/icons?i=python,c,numpy,pandas,jupyter,git,github,vscode&amp;perline=2" />
 
-<img align="right" width="180" src="https://skillicons.dev/icons?i=python,c,numpy,pandas,jupyter,git,github,vscode&perline=2"/>
+Hey there! I'm Sreeparna Dutta 👋
 
-Hey there! I'm **Sreeparna Dutta** 👋
-
-A second-year B.Tech undergraduate specializing in **Computer Science & Engineering (Artificial Intelligence & Machine Learning)**.
+A second-year B.Tech undergraduate specializing in Computer Science & Engineering (Artificial Intelligence & Machine Learning).
 
 I am passionate about understanding how intelligent systems work, solving computational problems, and transforming raw data into meaningful insights.
 
-My journey revolves around three things:
+My learning journey revolves around three major areas:
 
-- ⚡ Building strong algorithmic foundations.
-- 📊 Understanding and analyzing real-world data.
-- 🤖 Exploring the fundamentals of Artificial Intelligence and Machine Learning.
+⚡ Algorithmic Thinking: Practicing Data Structures & Algorithms using Python and C.
+
+📊 Data Intelligence: Exploring datasets, performing data cleaning, and extracting meaningful insights using NumPy and Pandas.
+
+🤖 AI/ML Foundations: Developing statistical thinking and understanding Machine Learning concepts.
 
 I believe that great technology begins with great fundamentals.
 
 <br clear="right"/>
 
----
-
-## ◈ MY TECHNOLOGY UNIVERSE
+◈ 02. MY TECHNOLOGY UNIVERSE
 
 <div align="center">
 
-### 💻 Programming Languages
+💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,c&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,c&amp;theme=dark" />
 
-### 📊 Data Science & Analytics
+📊 Data Science & Analytics
 
-<img src="https://skillicons.dev/icons?i=numpy,pandas&theme=dark" />
+<img src="https://skillicons.dev/icons?i=numpy,pandas&amp;theme=dark" />
 
-### ⚙️ Tools & Development Environment
+⚙️ Development Tools
 
-<img src="https://skillicons.dev/icons?i=anaconda,jupyter,vscode,git,github&theme=dark" />
+<img src="https://skillicons.dev/icons?i=anaconda,jupyter,vscode,git,github&amp;theme=dark" />
 
 </div>
 
----
-
-## ◈ WHAT I AM BUILDING MY EXPERTISE IN
+◈ 03. CORE TECHNICAL EXPERTISE
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ ALGORITHMIC THINKING
+⚡ ALGORITHMIC THINKING
 
-**Data Structures & Algorithms**
+Data Structures & Algorithms
 
-- Arrays & Strings
-- Linked Lists
-- Stacks & Queues
-- Recursion
-- Searching & Sorting
-- Two Pointers
-- Time Complexity
-- Space Complexity
-- Pointers & Memory Management in C
+Arrays & Strings
+
+Linked Lists
+
+Stacks & Queues
+
+Recursion
+
+Searching & Sorting
+
+Two Pointers
+
+Time Complexity
+
+Space Complexity
+
+Pointers & Memory Management in C
 
 <sub>Focus: Logical thinking and efficient problem-solving.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 📊 DATA INTELLIGENCE
+📊 DATA INTELLIGENCE
 
-**Data Analytics & AI/ML**
+Data Analytics & AI/ML
 
-- NumPy Array Computing
-- Pandas DataFrames
-- Data Cleaning
-- Data Preprocessing
-- Exploratory Data Analysis
-- Statistical Thinking
-- Data Transformation
-- Machine Learning Fundamentals
+NumPy Array Computing
+
+Pandas DataFrames
+
+Data Cleaning
+
+Data Preprocessing
+
+Exploratory Data Analysis
+
+Statistical Thinking
+
+Data Transformation
+
+Machine Learning Fundamentals
 
 <sub>Focus: Discovering patterns and extracting insights.</sub>
 
@@ -106,126 +115,178 @@ I believe that great technology begins with great fundamentals.
 </tr>
 </table>
 
----
+◈ 04. MY LEARNING ROADMAP
 
-## ◈ MY LEARNING ROADMAP
-
-```text
-              COMPUTER SCIENCE
-                     |
-          +----------+----------+
-          |                     |
-      PROGRAMMING            DATA SCIENCE
-          |                     |
-      Python & C             NumPy & Pandas
-          |                     |
-          DSA                    EDA
-          |                     |
-     Advanced DSA           Statistics
-          |                     |
-          +----------+----------+
-                     |
-              AI / ML FOUNDATIONS
-                     |
-             Data Preprocessing
-                     |
-              ML Algorithms
-                     |
-            Intelligent Systems
-```
+                 COMPUTER SCIENCE
+                        |
+             +----------+----------+
+             |                     |
+         PROGRAMMING           DATA SCIENCE
+             |                     |
+         Python & C             NumPy & Pandas
+             |                     |
+             DSA                   EDA
+             |                     |
+        Advanced DSA            Statistics
+             |                     |
+             +----------+----------+
+                        |
+                 AI / ML FOUNDATIONS
+                        |
+                 Data Preprocessing
+                        |
+                   ML Algorithms
+                        |
+                Intelligent Systems
 
 <details>
 <summary><b>🚀 Explore my current learning milestones</b></summary>
 
-| Learning Area | Current Focus |
-|---|---|
-| Python | Problem solving and clean coding |
-| C Programming | Pointers, memory and data structures |
-| DSA | Algorithmic patterns and complexity |
-| NumPy | Vectorization and numerical computing |
-| Pandas | Data manipulation and analysis |
-| AI/ML | Statistics and foundational algorithms |
-| Git & GitHub | Version control and collaboration |
+Learning Area
+
+Current Focus
+
+Python
+
+Problem solving and clean coding
+
+C Programming
+
+Pointers, memory and data structures
+
+DSA
+
+Algorithmic patterns and complexity
+
+NumPy
+
+Vectorization and numerical computing
+
+Pandas
+
+Data manipulation and analysis
+
+AI/ML
+
+Statistics and foundational algorithms
+
+Git & GitHub
+
+Version control and collaboration
 
 </details>
 
----
-
-## ◈ FEATURED PROJECTS
+◈ 05. FEATURED PROJECTS
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00E5FF,50:7209B7,100:00E5FF"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;height=3&amp;color=0:00E5FF,50:7209B7,100:00E5FF" />
 
 </div>
 
-| Project | Description | Technology |
-|---|---|---|
-| 🧠 DSA Playground | Algorithm implementations and problem-solving | Python, C |
-| 📈 Data Analysis Lab | Dataset exploration and visualization experiments | NumPy, Pandas |
-| 🤖 AI/ML Experiments | Foundational machine learning experiments | Python, JupyterLab |
+Project
 
-*New projects and research experiments are continuously being developed.*
+Description
 
----
+Technology
 
-## ◈ GITHUB PERFORMANCE DASHBOARD
+🧠 DSA Playground
+
+Algorithm implementations and problem-solving
+
+Python, C
+
+📈 Data Analysis Lab
+
+Dataset exploration and analysis
+
+NumPy, Pandas
+
+🤖 AI/ML Experiments
+
+Foundational machine learning experiments
+
+Python, JupyterLab
+
+More projects and research experiments are continuously being developed.
+
+◈ 06. GITHUB PERFORMANCE DASHBOARD
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050510&title_color=00E5FF&icon_color=BB86FC&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;count_private=true&amp;bg_color=050510&amp;title_color=00E5FF&amp;icon_color=BB86FC&amp;text_color=FFFFFF" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=050510&title_color=00E5FF&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=050510&amp;title_color=00E5FF&amp;text_color=FFFFFF" />
 
-<br/>
+<br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=050510&ring=00E5FF&fire=BB86FC&currStreakLabel=00E5FF"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&amp;theme=tokyonight&amp;hide_border=true&amp;background=050510&amp;ring=00E5FF&amp;fire=BB86FC&amp;currStreakLabel=00E5FF" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&amp;theme=tokyo-night&amp;hide_border=true&amp;bg_color=050510&amp;color=00E5FF&amp;line=BB86FC&amp;point=FFFFFF" />
 
 </div>
 
----
-
-## ◈ MY DEVELOPER PHILOSOPHY
+◈ 07. MY DEVELOPER PHILOSOPHY
 
 <div align="center">
 
-### THINK → CODE → ANALYZE → OPTIMIZE → INNOVATE
+THINK → CODE → ANALYZE → OPTIMIZE → INNOVATE
 
-| Principle | My Approach |
-|---|---|
-| 🧩 Logic | Understand before implementing |
-| ⚡ Efficiency | Think about complexity and optimization |
-| 📊 Analysis | Find patterns and meaningful insights |
-| 🧹 Quality | Write clean and readable code |
-| 🚀 Growth | Learn, experiment and improve continuously |
+Principle
+
+My Approach
+
+🧩 Logic
+
+Understand before implementing
+
+⚡ Efficiency
+
+Think about complexity and optimization
+
+📊 Analysis
+
+Find patterns and meaningful insights
+
+🧹 Quality
+
+Write clean and readable code
+
+🚀 Growth
+
+Learn, experiment and improve continuously
 
 </div>
 
----
+◈ 08. BEYOND THE CODE
 
-## ◈ BEYOND THE CODE
+I'm looking forward to connecting with developers, researchers, and technology enthusiasts.
 
-I'm actively looking forward to:
+Currently interested in:
 
-- 🏆 Hackathons and technical competitions
-- 🤝 Collaborative AI/ML projects
-- 🔬 Research-oriented learning
-- 🌐 Open-source contributions
-- 💼 Internship opportunities
+🏆 Hackathons & Technical Competitions
+
+🤝 Collaborative AI/ML Projects
+
+🔬 Research-Oriented Learning
+
+🌐 Open-Source Contributions
+
+💼 Internship Opportunities
 
 If you enjoy building technology, solving problems, or exploring AI, let's connect!
 
----
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:3C096C,100:050510&height=130&section=footer&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00B4D8,50:3C096C,100:050510&amp;height=130&amp;section=footer&amp;animation=twinkling" />
 
-### ✨ THINK BIG. CODE SMART. BUILD THE FUTURE.
+✨ THINK BIG. CODE SMART. BUILD THE FUTURE.
 
-**Thanks for visiting my digital workspace!**
+Thanks for visiting my digital workspace!
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=7209B7&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&amp;style=for-the-badge&amp;color=7209B7&amp;label=PROFILE+VIEWS" />
 
 <br/>
 
