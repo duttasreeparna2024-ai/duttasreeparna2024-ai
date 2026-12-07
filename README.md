@@ -1,28 +1,28 @@
 <div align="center">
-# ✨ Sreeparnda Dutta ✨
+# ✨ SREEPARNA DUTTA ✨
 ### `B.Tech CSE (AI & ML)` · `2nd Year Undergraduate` · `DSA & Data Analysis Enthusiast`
-![Branch](https://img.shields.io/badge/Department-CSE%20(AI%20%26%20ML)-6C63FF?style=for-the-badge)
-![Year](https://img.shields.io/badge/Academic%20Year-2nd%20Year-0984E3?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-DSA%20%7C%20Data%20Analysis%20%7C%20AI%2FML-00B894?style=for-the-badge)
-![Open To](https://img.shields.io/badge/Open%20To-Hackathons%20%26%20Internships-E17055?style=for-the-badge)
-<br/>
+<kbd>&nbsp;DSA in Python & C&nbsp;</kbd> &nbsp; <kbd>&nbsp;Data Analysis&nbsp;</kbd> &nbsp; <kbd>&nbsp;NumPy & Pandas&nbsp;</kbd> &nbsp; <kbd>&nbsp;Anaconda & JupyterLab&nbsp;</kbd> &nbsp; <kbd>&nbsp;Open to Hackathons & Internships&nbsp;</kbd>
+<br/><br/>
 *“Strong fundamentals in logic and data are the real foundation behind impactful AI.”*
 </div>
 ---
+> [!TIP]
+> **For Interviewers & Hackathon Judges:** I am a 2nd-year **CSE (AI & ML)** student combining strong algorithmic foundations (**DSA in Python & C**) with structured **Data Analysis** workflows (**NumPy, Pandas, Anaconda & JupyterLab**).
+---
 ### 💡 About Me
-Welcome to my GitHub workspace! I am **Sreeparnda Dutta**, a **2nd-year B.Tech Computer Science and Engineering (AI & ML)** undergraduate passionate about bridging **core algorithmic problem-solving** with **data-driven intelligence**.
+Welcome to my GitHub workspace! I am **Sreeparna Dutta**, a **2nd-year B.Tech Computer Science and Engineering (AI & ML)** undergraduate passionate about bridging **core algorithmic problem-solving** with **data-driven intelligence**.
 My approach to engineering is simple: before jumping into complex AI frameworks, build rock-solid fundamentals in **Data Structures & Algorithms** and **Data Analysis**. I spend most of my coding hours writing structured programs in **Python and C**, practicing algorithmic efficiency, and working inside **Anaconda & JupyterLab** to clean, transform, and analyze real-world datasets using **NumPy and Pandas**.
 - 🎓 **Department:** Computer Science & Engineering — Specialization in **Artificial Intelligence & Machine Learning**
 - 💻 **Core Engineering:** Practicing **DSA in Python & C** with strong attention to logic and Time/Space Complexity
-- 📊 **Data Science Lab:** Performing **Exploratory Data Analysis (EDA)** and array computing in **JupyterLab (Anaconda)**
+- 📊 **Data Science Lab:** Performing **Exploratory Data Analysis (EDA)** and numerical computing in **JupyterLab (Anaconda)**
 - 🌱 **Currently Exploring:** Statistical thinking, clean data pipelines, and foundational **Machine Learning** concepts
 - 🤝 **Looking For:** Hackathons, team-based AI/ML projects, open-source contributions, and summer internship opportunities
 ---
 ### 🧑‍💻 Developer Profile (`profile.py`)
 ```python
-class SreeparndaDutta:
+class SreeparnaDutta:
     def __init__(self):
-        self.name = "Sreeparnda Dutta"
+        self.name = "SREEPARNA DUTTA"
         self.department = "B.Tech CSE (Artificial Intelligence & Machine Learning)"
         self.year = "2nd Year Undergraduate"
         self.languages = ["Python", "C"]
@@ -65,17 +65,12 @@ class SreeparndaDutta:
 ---
 ### 🛠️ Technical Stack & Lab Environment
 <div align="center">
-#### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-#### Data Analysis & Scientific Computing
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-#### Development Environment & Version Control
-![JupyterLab](https://img.shields.io/badge/JupyterLab-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Programming Languages** | <kbd>&nbsp;Python&nbsp;</kbd> &nbsp; <kbd>&nbsp;C&nbsp;</kbd> |
+| **Data Analysis & AI/ML** | <kbd>&nbsp;NumPy&nbsp;</kbd> &nbsp; <kbd>&nbsp;Pandas&nbsp;</kbd> &nbsp; <kbd>&nbsp;Exploratory Data Analysis (EDA)&nbsp;</kbd> |
+| **Lab & Environment** | <kbd>&nbsp;Anaconda&nbsp;</kbd> &nbsp; <kbd>&nbsp;JupyterLab&nbsp;</kbd> |
+| **Version Control** | <kbd>&nbsp;Git&nbsp;</kbd> &nbsp; <kbd>&nbsp;GitHub&nbsp;</kbd> |
 </div>
 ---
 ### 📚 Detailed Skill & Learning Matrix
@@ -85,7 +80,7 @@ class SreeparndaDutta:
 | **C & Fundamentals** | Pointers, Arrays, Structs, Dynamic Memory, Linked Lists, Stacks | `Active Practice` — Understanding how data lives in memory |
 | **Data Analysis** | Pandas DataFrames, NumPy Arrays, Data Cleaning, Aggregation, EDA | `Active Building` — Extracting patterns from real datasets |
 | **AI & ML Lab** | Anaconda Environments, JupyterLab Notebooks, Reproducible Workflows | `Active Lab` — Preparing data pipelines for ML models |
-| **Next Milestones** | Trees, Graphs, Dynamic Programming, Matplotlib/Seaborn & Scikit-learn | `In Progress` — Stepping into full ML modeling |
+| **Next Milestones** | Trees, Graphs, Dynamic Programming, Data Visualization & Machine Learning | `In Progress` — Stepping into full ML modeling |
 ---
 ### 🔍 My Problem-Solving & Analysis Workflow
 <details>
