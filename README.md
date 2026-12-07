@@ -1,104 +1,192 @@
+# ✨ SREEPARNA DUTTA
+
 <div align="center">
-# ✨ SREEPARNA DUTTA ✨
-### `B.Tech CSE (AI & ML)` · `2nd Year Undergraduate` · `DSA & Data Analysis Enthusiast`
-<kbd>&nbsp;DSA in Python & C&nbsp;</kbd> &nbsp; <kbd>&nbsp;Data Analysis&nbsp;</kbd> &nbsp; <kbd>&nbsp;NumPy & Pandas&nbsp;</kbd> &nbsp; <kbd>&nbsp;Anaconda & JupyterLab&nbsp;</kbd> &nbsp; <kbd>&nbsp;Open to Hackathons & Internships&nbsp;</kbd>
-<br/><br/>
-*“Strong fundamentals in logic and data are the real foundation behind impactful AI.”*
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Computer+Science+%7C+AI+%26+ML;DSA+Enthusiast+%7C+Python+%26+C;Data+Analysis+%7C+NumPy+%26+Pandas;Learning+Today.+Building+Tomorrow." alt="Typing SVG" />
+
+### B.Tech CSE (Artificial Intelligence & Machine Learning)
+**2nd Year Undergraduate | Aspiring AI/ML Engineer**
+
+<br/>
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)](https://en.wikipedia.org/wiki/C_(programming_language))
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org)
+[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
+
+**Building strong fundamentals. Exploring intelligent systems. Turning data into insights.**
+
 </div>
+
 ---
-> [!TIP]
-> **For Interviewers & Hackathon Judges:** I am a 2nd-year **CSE (AI & ML)** student combining strong algorithmic foundations (**DSA in Python & C**) with structured **Data Analysis** workflows (**NumPy, Pandas, Anaconda & JupyterLab**).
+
+## 👩‍💻 About Me
+
+Hello! I'm **Sreeparna Dutta**, a second-year B.Tech undergraduate specializing in **Computer Science & Engineering (Artificial Intelligence & Machine Learning)**.
+
+I believe that becoming a good AI/ML engineer starts with understanding the fundamentals of computer science, developing logical thinking, and learning how to work with data.
+
+My current learning journey focuses on three major areas:
+
+- ⚡ **Problem Solving:** Practicing Data Structures & Algorithms using Python and C.
+- 📊 **Data Analytics:** Exploring datasets, performing data cleaning, and extracting meaningful insights using NumPy and Pandas.
+- 🤖 **AI/ML Foundations:** Developing statistical thinking and understanding the fundamentals of Machine Learning.
+
+I'm continuously learning, experimenting with code, and looking forward to collaborating on meaningful technology projects.
+
 ---
-### 💡 About Me
-Welcome to my GitHub workspace! I am **Sreeparna Dutta**, a **2nd-year B.Tech Computer Science and Engineering (AI & ML)** undergraduate passionate about bridging **core algorithmic problem-solving** with **data-driven intelligence**.
-My approach to engineering is simple: before jumping into complex AI frameworks, build rock-solid fundamentals in **Data Structures & Algorithms** and **Data Analysis**. I spend most of my coding hours writing structured programs in **Python and C**, practicing algorithmic efficiency, and working inside **Anaconda & JupyterLab** to clean, transform, and analyze real-world datasets using **NumPy and Pandas**.
-- 🎓 **Department:** Computer Science & Engineering — Specialization in **Artificial Intelligence & Machine Learning**
-- 💻 **Core Engineering:** Practicing **DSA in Python & C** with strong attention to logic and Time/Space Complexity
-- 📊 **Data Science Lab:** Performing **Exploratory Data Analysis (EDA)** and numerical computing in **JupyterLab (Anaconda)**
-- 🌱 **Currently Exploring:** Statistical thinking, clean data pipelines, and foundational **Machine Learning** concepts
-- 🤝 **Looking For:** Hackathons, team-based AI/ML projects, open-source contributions, and summer internship opportunities
----
-### 🧑‍💻 Developer Profile (`profile.py`)
-```python
-class SreeparnaDutta:
-    def __init__(self):
-        self.name = "SREEPARNA DUTTA"
-        self.department = "B.Tech CSE (Artificial Intelligence & Machine Learning)"
-        self.year = "2nd Year Undergraduate"
-        self.languages = ["Python", "C"]
-        self.dsa_focus = [
-            "Arrays & Strings",
-            "Linked Lists, Stacks & Queues",
-            "Recursion, Searching & Sorting",
-            "Time & Space Complexity Analysis",
-        ]
-        self.data_stack = ["NumPy", "Pandas", "Exploratory Data Analysis (EDA)"]
-        self.environment = ["Anaconda", "JupyterLab", "Git", "GitHub"]
-        self.open_to = ["Hackathons", "AI/ML Research & Projects", "Internships"]
-    def motto(self) -> str:
-        return "Learn deeply, write clean code, and turn data into clarity."
-```
----
-### 🎯 Core Engineering & Analytical Pillars
+
+## 🎯 My Technical Focus
+
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>⚡ Data Structures & Algorithms (Python & C)</h3>
-<ul>
-  <li><b>Dual-Language Fluency:</b> Solving algorithmic problems in <b>Python</b> for rapid prototyping and in <b>C</b> for deeper control over memory and pointers.</li>
-  <li><b>Core Structures:</b> Hands-on practice with Arrays, Strings, Linked Lists, Stacks, Queues, Recursion, and Searching/Sorting algorithms.</li>
-  <li><b>Efficiency Mindset:</b> Breaking down edge cases first, optimizing brute-force ideas, and analyzing <b>Big-O Time & Space Complexity</b>.</li>
-  <li><b>Clean Coding Habits:</b> Writing modular, readable functions with meaningful variable names and clear logic.</li>
-</ul>
+
+### ⚡ Data Structures & Algorithms
+
+- Arrays and Strings
+- Linked Lists
+- Stacks and Queues
+- Recursion
+- Searching and Sorting
+- Two Pointers
+- Time & Space Complexity
+- Memory and Pointer Fundamentals in C
+
+**Languages:** Python | C
+
 </td>
 <td width="50%" valign="top">
-<h3>📊 Data Analysis & AI/ML Foundations</h3>
-<ul>
-  <li><b>Data Wrangling with Pandas:</b> Loading, inspecting, filtering, grouping, merging, and handling missing or noisy values in structured datasets.</li>
-  <li><b>Numerical Computing with NumPy:</b> Working with multi-dimensional arrays, broadcasting, vectorized math, and fast numerical transformations.</li>
-  <li><b>JupyterLab & Anaconda Workflow:</b> Building reproducible, well-documented analysis notebooks with step-by-step markdown explanations.</li>
-  <li><b>AI/ML Readiness:</b> Translating raw datasets into clean, structured inputs ready for statistical insights and predictive modeling.</li>
-</ul>
+
+### 📊 Data Analytics & AI/ML
+
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis (EDA)
+- NumPy Numerical Computing
+- Pandas DataFrames
+- Data Transformation
+- Statistical Thinking
+- Jupyter Notebook Workflows
+- Machine Learning Fundamentals
+
+**Tools:** Anaconda | JupyterLab
+
 </td>
 </tr>
 </table>
+
 ---
-### 🛠️ Technical Stack & Lab Environment
+
+## 🛠️ Tech Stack
+
 <div align="center">
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Programming Languages** | <kbd>&nbsp;Python&nbsp;</kbd> &nbsp; <kbd>&nbsp;C&nbsp;</kbd> |
-| **Data Analysis & AI/ML** | <kbd>&nbsp;NumPy&nbsp;</kbd> &nbsp; <kbd>&nbsp;Pandas&nbsp;</kbd> &nbsp; <kbd>&nbsp;Exploratory Data Analysis (EDA)&nbsp;</kbd> |
-| **Lab & Environment** | <kbd>&nbsp;Anaconda&nbsp;</kbd> &nbsp; <kbd>&nbsp;JupyterLab&nbsp;</kbd> |
-| **Version Control** | <kbd>&nbsp;Git&nbsp;</kbd> &nbsp; <kbd>&nbsp;GitHub&nbsp;</kbd> |
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,c" />
+
+### Data Science & Analytics
+
+<img src="https://skillicons.dev/icons?i=numpy,pandas" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=anaconda,jupyter,vscode,git,github" />
+
 </div>
+
 ---
-### 📚 Detailed Skill & Learning Matrix
-| Domain | Tools / Concepts | Current Level & Focus |
-| :--- | :--- | :--- |
-| **DSA in Python** | Lists, Dicts, Sets, Recursion, Two-Pointers, Searching & Sorting | `Active Practice` — Building speed & clean problem-solving patterns |
-| **C & Fundamentals** | Pointers, Arrays, Structs, Dynamic Memory, Linked Lists, Stacks | `Active Practice` — Understanding how data lives in memory |
-| **Data Analysis** | Pandas DataFrames, NumPy Arrays, Data Cleaning, Aggregation, EDA | `Active Building` — Extracting patterns from real datasets |
-| **AI & ML Lab** | Anaconda Environments, JupyterLab Notebooks, Reproducible Workflows | `Active Lab` — Preparing data pipelines for ML models |
-| **Next Milestones** | Trees, Graphs, Dynamic Programming, Data Visualization & Machine Learning | `In Progress` — Stepping into full ML modeling |
+
+## 📚 Learning & Development Roadmap
+
+| Domain | Technologies / Concepts | Focus |
+|:---|:---|:---|
+| Programming | Python, C | Logic building & programming fundamentals |
+| DSA | Arrays, Strings, Linked Lists, Stacks, Queues | Algorithmic problem solving |
+| Advanced DSA | Trees, Graphs, Dynamic Programming | Expanding problem-solving skills |
+| Data Analysis | NumPy, Pandas, EDA | Data manipulation & insights |
+| Development | Git, GitHub, JupyterLab | Clean and reproducible workflows |
+| AI/ML | Statistics, Data Preprocessing, ML Algorithms | Building foundational ML knowledge |
+
 ---
-### 🔍 My Problem-Solving & Analysis Workflow
-<details>
-<summary><b>Click to expand how I approach DSA & Data Analysis problems</b></summary>
-<br/>
-1. **Understand the Problem First:** Clarify inputs, outputs, constraints, and edge cases before writing a single line of code.
-2. **Design & Validate:** Start with a clear baseline solution (for DSA) or initial data profiling (`head()`, `info()`, `describe()` in Pandas for Data Analysis).
-3. **Optimize & Clean:** Improve time/space complexity in Python/C, or handle nulls, outliers, and feature formatting cleanly using NumPy & Pandas.
-4. **Document Clearly:** Keep JupyterLab notebooks readable with headings, explanations, and clear takeaways so anyone reviewing my repo can follow the logic effortlessly.
-</details>
+
+## 🧠 My Problem-Solving Philosophy
+
+> "Don't just write code to solve a problem. Understand the problem well enough to explain why your solution works."
+
+My approach:
+
+1. **Understand** — Identify the problem, constraints, and edge cases.
+2. **Analyze** — Develop a logical approach before implementation.
+3. **Implement** — Write structured and readable code.
+4. **Optimize** — Evaluate time and space complexity.
+5. **Document** — Maintain understandable code and reproducible notebooks.
+
 ---
-### 🏆 What Interviewers & Hackathon Judges Can Expect From Me
-- **Strong Fundamentals Over Shortcuts:** Comfortable explaining both *why* an algorithm works and *how* data transforms step-by-step.
-- **Reproducible Notebooks & Clean Repos:** Focused on writing neat, well-structured Python/C code and organized `.ipynb` notebooks.
-- **Fast, Curious Learner:** Actively growing from 2nd-year CSE (AI & ML) foundations toward building practical, end-to-end AI applications.
-- **Team-Ready Mindset:** Eager to collaborate in hackathons, brainstorm solutions under tight deadlines, and ship working prototypes.
+
+## 🚀 Featured Projects
+
+I'm working towards building practical projects that combine programming, data analysis, and artificial intelligence.
+
+| Project Area | Goal |
+|:---|:---|
+| DSA Practice Repository | Implementing fundamental algorithms in Python and C |
+| Data Analysis Projects | Exploring real-world datasets using NumPy and Pandas |
+| AI/ML Experiments | Learning predictive modelling and machine learning workflows |
+
+*More projects and experiments will be added as I continue learning and building.*
+
 ---
+
+## 📈 GitHub Analytics
+
 <div align="center">
-### 🌱 Always learning, building, and open to meaningful opportunities in Tech, Data & AI!
-*Thanks for visiting my profile — feel free to explore my repositories as I keep building!* ⭐
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true" />
+
+</div>
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Data Structures & Algorithms
+- Efficient Data Manipulation with Pandas
+- Numerical Computing with NumPy
+- Statistics for Data Science
+- Machine Learning Fundamentals
+- Building practical AI/ML projects
+
+---
+
+## 🤝 Let's Connect & Collaborate
+
+I'm interested in connecting with developers, researchers, and technology enthusiasts.
+
+**Open to:**
+- Hackathons & Technical Competitions
+- AI/ML Projects
+- Data Analytics Projects
+- Open-Source Contributions
+- Research Collaborations
+- Internship Opportunities
+
+<div align="center">
+
+### ⭐ Learn Deeply. Think Logically. Build Intelligently.
+
+*Thanks for visiting my GitHub profile! Let's learn, collaborate, and build something meaningful.*
+
 </div>
